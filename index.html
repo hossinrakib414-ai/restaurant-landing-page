@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Savory Bistro | Exquisite Dining</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Savory<span>Bistro</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn btn-nav">Book a Table</a>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Experience the Art of <br><span class="highlight">Fine Dining</span></h1>
+      <p>Where exceptional flavor meets a spectacular ambiance. Crafted by world-class chefs.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-secondary">Reservation</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <div class="section-header">
+      <h2>Our Culinary Masterpieces</h2>
+      <p>Filter through our hand-crafted seasonal menu</p>
+    </div>
+
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="mains">Mains</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-item" data-category="mains">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80"
+          alt="Ribeye Steak">
+        <div class="item-info">
+          <div class="item-title">
+            <h3>Grilled Ribeye Steak</h3>
+            <span class="price">$34</span>
+          </div>
+          <p>Premium aged beef served with rosemary garlic butter and roasted seasonal vegetables.</p>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="mains">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80"
+          alt="Salmon">
+        <div class="item-info">
+          <div class="item-title">
+            <h3>Pan-Seared Salmon</h3>
+            <span class="price">$28</span>
+          </div>
+          <p>Crispy skin salmon over a bed of creamy lemon-herb risotto and asparagus.</p>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="desserts">
+        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80"
+          alt="Chocolate Lava Cake">
+        <div class="item-info">
+          <div class="item-title">
+            <h3>Chocolate Lava Cake</h3>
+            <span class="price">$12</span>
+          </div>
+          <p>Rich Belgian chocolate cake with a molten center, served with vanilla bean ice cream.</p>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80"
+          alt="Signature Cocktail">
+        <div class="item-info">
+          <div class="item-title">
+            <h3>Old Fashioned Twist</h3>
+            <span class="price">$14</span>
+          </div>
+          <p>Premium bourbon, bitters, orange peel, infused with a hint of cherry wood smoke.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="reservation-box">
+      <h2>Book Your Experience</h2>
+      <form id="reservation-form">
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-row">
+          <input type="date" id="date" required>
+          <input type="time" id="time" required>
+        </div>
+        <div class="form-group">
+          <select id="guests" required>
+            <option value="" disabled selected>Number of Guests</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4">4+ People</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Savory Bistro. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
